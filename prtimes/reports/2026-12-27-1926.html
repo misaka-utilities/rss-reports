@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PR TIMES 株価材料チェック</title>
+
+  <style>
+    body {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      line-height: 1.6;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    header,
+    .article {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    .summary {
+      color: #555;
+    }
+
+    button {
+      width: 100%;
+      max-width: 420px;
+      padding: 14px 20px;
+      border: 0;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #copyStatus {
+      min-height: 1.5em;
+      font-weight: bold;
+    }
+
+    .article {
+      display: flex;
+      gap: 16px;
+    }
+
+    .number {
+      min-width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    a {
+      color: #1259c3;
+    }
+
+    .date {
+      margin-bottom: 0;
+      color: #666;
+      font-size: 14px;
+    }
+
+    textarea {
+      position: fixed;
+      left: -9999px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>PR TIMES 株価材料チェック</h1>
+
+    <p class="summary">
+      取得日時：2026/12/27 19:26<br>
+      対象記事：31件
+    </p>
+
+    <button type="button" id="copyButton">
+      分析用テキストをコピー
+    </button>
+
+    <p id="copyStatus" aria-live="polite"></p>
+  </header>
+
+  <main>
+    
+      <article class="article">
+        <div class="number">1</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000011.000175756.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              パン業界で日本初！そしゃく配慮食品のJAS認証を取得した「おばあちゃんぱん」。品川区のウェルビーイング・SDGs推進ファンド事業として、オンラインモニター販売開始！全国で無料試食会も！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-25T18:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">2</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000017.000145071.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              A NEW CHAPTER.
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">3</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000010.000184880.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              京都を楽しむ、京都を守る。iiTECが観光と防災の垣根を越えた地域DXへ
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:40:43+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">4</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000315.000137731.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【国の補助金3つの採択15,934件を調査】事業計画名にAIの語があるのは1,213件（7.6%）。AIの使い道は事務・管理が最多で、東京都は24.5%と東京都以外の4.9倍
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T12:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">5</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000048.000131407.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【求人30万件以上突破】人材紹介の副業「SCOUTIA（スカウティア）」、4つの求人データベースと契約し、紹介できる求人を拡大
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T11:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">6</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000001413.000074768.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              2027年の運勢｜水晶玉子がグラフで占う2027年あなたの全体運。公式占いサイトにて一般公開中
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:42:23+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">7</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000102.000183816.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              『The Missing Wealth of Nations』ガブリエル・ズックマン （Gabriel Zucman）著 論文読書会開催のお知らせ
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:42:23+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">8</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000101.000183816.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              『Income and Wealth Heterogeneity in the Macroeconomy』ペール・クルセル （Per Krusell）著 論文読書会開催のお知らせ
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:42:23+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">9</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000014.000155191.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【取材のご案内】一般公募で集った出演者が、福岡市民ホールで世界的指揮者 西本智実が芸術監督/指揮を務める《カルミナ・ブラーナ》に出演！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">10</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000138.000160136.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              約20ページの見積書をAIが約1分で読み取り――CONOC×LIFEFUND、工務店の見積もりAI化を実演
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T14:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">11</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000199.000126693.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              年末恒例「蟹の青空市」が今年も開幕！かに料理専門店「甲羅本店」に年末の買い物客が続々と来店
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T14:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">12</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000059.000120051.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【関東初出店】濃厚抹茶スイーツブランド「MAMIDORI」が日本橋三越本店の「あんこ博覧会(R)」に2027年1月27日から期間限定出店！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T12:40:34+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">13</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000213.000119340.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              東京ディズニーリゾート(R)のお正月　本日、新春を彩る門松が東京ディズニーシー(R)に登場！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">14</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000192.000053820.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              「NPBジュニアトーナメント KONAMI CUP 2026」プロスピ賞は阪神タイガースJr.が受賞
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">15</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000029.000175864.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【開催決定！】関西コレクションプロデュース日本最大規模の女子学生参加型イベント 2027 SUMMER in YOKOHAMA
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">16</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000028.000175864.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【開催決定！】関西コレクションプロデュース日本最大規模の女子学生参加型イベント GAKUSEI RUNWAY 2027 SUMMER in OSAKA @Zepp難波
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">17</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000027.000175864.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【開催決定！】関西コレクションプロデュース日本最大規模の女子学生参加型イベント GAKUSEI RUNWAY 2027 SUMMER in OSAKA @なんばHatch
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">18</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000026.000175864.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【開催決定！】関西コレクションプロデュース日本最大規模の女子学生参加型イベント GAKUSEI RUNWAY 2027 WINTER in SAPPORO
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T17:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">19</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000007.000183391.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              プラチナ・キャリアセンター、副業・兼業を希望する50歳以上の人材と企業をつなぐ「第5回 交流イベント」を1月20日に開催
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:45:19+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">20</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000003.000196161.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              デビューから43日でApolloRed1初来日公演へ。HISPLINTERが見出した新鋭ラッパーya＄me、2nd Single『my shawty』を12月27日リリース
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T12:40:34+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">21</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000007.000195898.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              &#039;ラップスタア&#039;で話題の＄ILVA &amp; 16の2人がWネームでNEW ALBUM &#039;CHANGE&#039; をリリース!! ALBUMから&#039;STAR&#039;のMusic Videoが公開!!
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:40:43+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">22</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000016.000123386.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              Pen＆Sports(ペンスポ)「2026年に読まれた記事」トップ10を発表
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:40:43+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">23</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000004138.000025003.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【松坂屋名古屋店】いちご大好き！『My Sweet Strawberry！いちごに恋して』
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:40:43+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">24</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000008.000154333.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              沖縄・国際通りエリアの「琉球ソフトクリーム」が開業2周年、累計販売89,000点突破　Googleマップのクチコミ950件以上、評価4.9
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">25</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000005620.000029501.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              BSよしもとで笑い納め＆初笑い！年末年始特別編成の番組ラインナップ公開
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">26</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000395.000044784.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              『2026 HWANG IN YOUP Fanmeeting Tour [To you] in OSAKA』本日12/27(日)18時プレイガイド先行(先着)受付開始
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">27</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000089.000055149.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【愛媛・松山】アート不動産、住まいの成約者様向けに「GREEN BASE」5%OFF優待を実施中
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">28</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000309.000096552.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              大畑隆也選手 入籍のお知らせ
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T12:45:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">29</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000088.000055149.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【愛媛・松山】SUMiTAS松山南店、全68店舗中で仲介契約件数「第1位」を獲得
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">30</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000921.000062166.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【竜田口駅徒歩7分】トランクルーム「スペラボ熊本新南部店」が2027年1月1日にオープン！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:15:18+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">31</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000100.000183816.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              『The Case for a Progressive Tax』エマニュエル・サエズ （Emmanuel Saez）著 論文読書会開催のお知らせ
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-27T16:15:18+09:00</p>
+        </div>
+      </article>
+  </main>
+
+  <textarea id="analysisText">以下はPR TIMESの新着記事一覧です。
+取得日時: 2026/12/27 19:26
+記事数: 31
+
+日本株投資家の視点で分析してください。
+
+日本の上場企業、その子会社、ブランド、保有IPに関連し、
+売上、利益、集客、受注、価格、事業価値、知名度などに
+影響する可能性がある記事を抽出してください。
+
+各候補について、次を示してください。
+
+1. 関連する上場企業名と証券コード
+2. 記事との関係
+3. 株価材料としての強さ（高・中・低）
+4. 注目する理由
+5. 業績への影響経路
+6. 追加で確認すべき情報
+7. 資本関係や証券コードの不確実性
+
+有望な記事がない場合は、無理に候補を挙げず、
+「今回は強い株価材料なし」と明記してください。
+
+=== 記事一覧 ===
+
+1.
+タイトル: パン業界で日本初！そしゃく配慮食品のJAS認証を取得した「おばあちゃんぱん」。品川区のウェルビーイング・SDGs推進ファンド事業として、オンラインモニター販売開始！全国で無料試食会も！
+URL: https://prtimes.jp/main/html/rd/p/000000011.000175756.html
+公開日時: 2026-12-25T18:15:18+09:00
+
+2.
+タイトル: A NEW CHAPTER.
+URL: https://prtimes.jp/main/html/rd/p/000000017.000145071.html
+公開日時: 2026-12-27T16:15:18+09:00
+
+3.
+タイトル: 京都を楽しむ、京都を守る。iiTECが観光と防災の垣根を越えた地域DXへ
+URL: https://prtimes.jp/main/html/rd/p/000000010.000184880.html
+公開日時: 2026-12-27T16:40:43+09:00
+
+4.
+タイトル: 【国の補助金3つの採択15,934件を調査】事業計画名にAIの語があるのは1,213件（7.6%）。AIの使い道は事務・管理が最多で、東京都は24.5%と東京都以外の4.9倍
+URL: https://prtimes.jp/main/html/rd/p/000000315.000137731.html
+公開日時: 2026-12-27T12:15:18+09:00
+
+5.
+タイトル: 【求人30万件以上突破】人材紹介の副業「SCOUTIA（スカウティア）」、4つの求人データベースと契約し、紹介できる求人を拡大
+URL: https://prtimes.jp/main/html/rd/p/000000048.000131407.html
+公開日時: 2026-12-27T11:40:35+09:00
+
+6.
+タイトル: 2027年の運勢｜水晶玉子がグラフで占う2027年あなたの全体運。公式占いサイトにて一般公開中
+URL: https://prtimes.jp/main/html/rd/p/000001413.000074768.html
+公開日時: 2026-12-27T17:42:23+09:00
+
+7.
+タイトル: 『The Missing Wealth of Nations』ガブリエル・ズックマン （Gabriel Zucman）著 論文読書会開催のお知らせ
+URL: https://prtimes.jp/main/html/rd/p/000000102.000183816.html
+公開日時: 2026-12-27T17:42:23+09:00
+
+8.
+タイトル: 『Income and Wealth Heterogeneity in the Macroeconomy』ペール・クルセル （Per Krusell）著 論文読書会開催のお知らせ
+URL: https://prtimes.jp/main/html/rd/p/000000101.000183816.html
+公開日時: 2026-12-27T17:42:23+09:00
+
+9.
+タイトル: 【取材のご案内】一般公募で集った出演者が、福岡市民ホールで世界的指揮者 西本智実が芸術監督/指揮を務める《カルミナ・ブラーナ》に出演！
+URL: https://prtimes.jp/main/html/rd/p/000000014.000155191.html
+公開日時: 2026-12-27T17:15:18+09:00
+
+10.
+タイトル: 約20ページの見積書をAIが約1分で読み取り――CONOC×LIFEFUND、工務店の見積もりAI化を実演
+URL: https://prtimes.jp/main/html/rd/p/000000138.000160136.html
+公開日時: 2026-12-27T14:15:17+09:00
+
+11.
+タイトル: 年末恒例「蟹の青空市」が今年も開幕！かに料理専門店「甲羅本店」に年末の買い物客が続々と来店
+URL: https://prtimes.jp/main/html/rd/p/000000199.000126693.html
+公開日時: 2026-12-27T14:15:17+09:00
+
+12.
+タイトル: 【関東初出店】濃厚抹茶スイーツブランド「MAMIDORI」が日本橋三越本店の「あんこ博覧会(R)」に2027年1月27日から期間限定出店！
+URL: https://prtimes.jp/main/html/rd/p/000000059.000120051.html
+公開日時: 2026-12-27T12:40:34+09:00
+
+13.
+タイトル: 東京ディズニーリゾート(R)のお正月　本日、新春を彩る門松が東京ディズニーシー(R)に登場！
+URL: https://prtimes.jp/main/html/rd/p/000000213.000119340.html
+公開日時: 2026-12-27T17:15:18+09:00
+
+14.
+タイトル: 「NPBジュニアトーナメント KONAMI CUP 2026」プロスピ賞は阪神タイガースJr.が受賞
+URL: https://prtimes.jp/main/html/rd/p/000000192.000053820.html
+公開日時: 2026-12-27T17:15:18+09:00
+
+15.
+タイトル: 【開催決定！】関西コレクションプロデュース日本最大規模の女子学生参加型イベント 2027 SUMMER in YOKOHAMA
+URL: https://prtimes.jp/main/html/rd/p/000000029.000175864.html
+公開日時: 2026-12-27T17:15:18+09:00
+
+16.
+タイトル: 【開催決定！】関西コレクションプロデュース日本最大規模の女子学生参加型イベント GAKUSEI RUNWAY 2027 SUMMER in OSAKA @Zepp難波
+URL: https://prtimes.jp/main/html/rd/p/000000028.000175864.html
+公開日時: 2026-12-27T17:15:18+09:00
+
+17.
+タイトル: 【開催決定！】関西コレクションプロデュース日本最大規模の女子学生参加型イベント GAKUSEI RUNWAY 2027 SUMMER in OSAKA @なんばHatch
+URL: https://prtimes.jp/main/html/rd/p/000000027.000175864.html
+公開日時: 2026-12-27T17:15:18+09:00
+
+18.
+タイトル: 【開催決定！】関西コレクションプロデュース日本最大規模の女子学生参加型イベント GAKUSEI RUNWAY 2027 WINTER in SAPPORO
+URL: https://prtimes.jp/main/html/rd/p/000000026.000175864.html
+公開日時: 2026-12-27T17:15:18+09:00
+
+19.
+タイトル: プラチナ・キャリアセンター、副業・兼業を希望する50歳以上の人材と企業をつなぐ「第5回 交流イベント」を1月20日に開催
+URL: https://prtimes.jp/main/html/rd/p/000000007.000183391.html
+公開日時: 2026-12-27T16:45:19+09:00
+
+20.
+タイトル: デビューから43日でApolloRed1初来日公演へ。HISPLINTERが見出した新鋭ラッパーya＄me、2nd Single『my shawty』を12月27日リリース
+URL: https://prtimes.jp/main/html/rd/p/000000003.000196161.html
+公開日時: 2026-12-27T12:40:34+09:00
+
+21.
+タイトル: &#039;ラップスタア&#039;で話題の＄ILVA &amp; 16の2人がWネームでNEW ALBUM &#039;CHANGE&#039; をリリース!! ALBUMから&#039;STAR&#039;のMusic Videoが公開!!
+URL: https://prtimes.jp/main/html/rd/p/000000007.000195898.html
+公開日時: 2026-12-27T16:40:43+09:00
+
+22.
+タイトル: Pen＆Sports(ペンスポ)「2026年に読まれた記事」トップ10を発表
+URL: https://prtimes.jp/main/html/rd/p/000000016.000123386.html
+公開日時: 2026-12-27T16:40:43+09:00
+
+23.
+タイトル: 【松坂屋名古屋店】いちご大好き！『My Sweet Strawberry！いちごに恋して』
+URL: https://prtimes.jp/main/html/rd/p/000004138.000025003.html
+公開日時: 2026-12-27T16:40:43+09:00
+
+24.
+タイトル: 沖縄・国際通りエリアの「琉球ソフトクリーム」が開業2周年、累計販売89,000点突破　Googleマップのクチコミ950件以上、評価4.9
+URL: https://prtimes.jp/main/html/rd/p/000000008.000154333.html
+公開日時: 2026-12-27T16:15:18+09:00
+
+25.
+タイトル: BSよしもとで笑い納め＆初笑い！年末年始特別編成の番組ラインナップ公開
+URL: https://prtimes.jp/main/html/rd/p/000005620.000029501.html
+公開日時: 2026-12-27T16:15:18+09:00
+
+26.
+タイトル: 『2026 HWANG IN YOUP Fanmeeting Tour [To you] in OSAKA』本日12/27(日)18時プレイガイド先行(先着)受付開始
+URL: https://prtimes.jp/main/html/rd/p/000000395.000044784.html
+公開日時: 2026-12-27T16:15:18+09:00
+
+27.
+タイトル: 【愛媛・松山】アート不動産、住まいの成約者様向けに「GREEN BASE」5%OFF優待を実施中
+URL: https://prtimes.jp/main/html/rd/p/000000089.000055149.html
+公開日時: 2026-12-27T16:15:18+09:00
+
+28.
+タイトル: 大畑隆也選手 入籍のお知らせ
+URL: https://prtimes.jp/main/html/rd/p/000000309.000096552.html
+公開日時: 2026-12-27T12:45:17+09:00
+
+29.
+タイトル: 【愛媛・松山】SUMiTAS松山南店、全68店舗中で仲介契約件数「第1位」を獲得
+URL: https://prtimes.jp/main/html/rd/p/000000088.000055149.html
+公開日時: 2026-12-27T16:15:18+09:00
+
+30.
+タイトル: 【竜田口駅徒歩7分】トランクルーム「スペラボ熊本新南部店」が2027年1月1日にオープン！
+URL: https://prtimes.jp/main/html/rd/p/000000921.000062166.html
+公開日時: 2026-12-27T16:15:18+09:00
+
+31.
+タイトル: 『The Case for a Progressive Tax』エマニュエル・サエズ （Emmanuel Saez）著 論文読書会開催のお知らせ
+URL: https://prtimes.jp/main/html/rd/p/000000100.000183816.html
+公開日時: 2026-12-27T16:15:18+09:00</textarea>
+
+  <script>
+    const copyButton = document.getElementById("copyButton");
+    const copyStatus = document.getElementById("copyStatus");
+    const analysisText = document.getElementById("analysisText");
+
+    copyButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(analysisText.value);
+        copyStatus.textContent = "コピーしました。ChatGPTへ貼り付けてください。";
+      } catch (error) {
+        analysisText.focus();
+        analysisText.select();
+        document.execCommand("copy");
+        copyStatus.textContent = "コピーしました。ChatGPTへ貼り付けてください。";
+      }
+    });
+  </script>
+</body>
+</html>
