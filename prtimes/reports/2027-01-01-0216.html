@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PR TIMES 株価材料チェック</title>
+
+  <style>
+    body {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      line-height: 1.6;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    header,
+    .article {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    .summary {
+      color: #555;
+    }
+
+    button {
+      width: 100%;
+      max-width: 420px;
+      padding: 14px 20px;
+      border: 0;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #copyStatus {
+      min-height: 1.5em;
+      font-weight: bold;
+    }
+
+    .article {
+      display: flex;
+      gap: 16px;
+    }
+
+    .number {
+      min-width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    a {
+      color: #1259c3;
+    }
+
+    .date {
+      margin-bottom: 0;
+      color: #666;
+      font-size: 14px;
+    }
+
+    textarea {
+      position: fixed;
+      left: -9999px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>PR TIMES 株価材料チェック</h1>
+
+    <p class="summary">
+      取得日時：2027/01/01 02:16<br>
+      対象記事：41件
+    </p>
+
+    <button type="button" id="copyButton">
+      分析用テキストをコピー
+    </button>
+
+    <p id="copyStatus" aria-live="polite"></p>
+  </header>
+
+  <main>
+    
+      <article class="article">
+        <div class="number">1</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000650.000158730.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              少数株ドットコム、創業者・山中裕　読書会「鈴木一功・田中亘『バリュエーションの理論と実務』を読む」を3月10日に開催
+            </a>
+          </h2>
+          <p class="date">公開日時：2027-01-01T02:10:02+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">2</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000125.000121749.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              会議737件の文字起こしにAIを使った費用を公開
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-30T14:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">3</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000008.000175322.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              AIが24時間いつでも問診、医師からLINEでオーダーメイドに返事が届く健康相談を1月開始。健康管理アプリ「URカルテ」が、国の「デジタル化・AI導入補助金2026」の対象ITツールに登録
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:40:36+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">4</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000003.000197343.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              LightSpeed Studios、ゲーム用3Dアセットの構造を考慮した生成・編集を支援する「LAP 3D Agent」を発表
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">5</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000003.000161697.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              リーガルアクセス、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">6</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000002.000197530.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              中小企業の仕組み全体をAIとDXで見直す、オーダーメイド開発を1月に開始。要件定義とデモは一定の範囲まで無料、決めた範囲の開発費は途中で上げない
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">7</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000006.000188524.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              株式会社Gen AI Beans、事務の仕事ひとつからAI社員に任せる「AI置き換え戦略室」を正式提供開始 ―― お客さまへの送信や登録の前に、必ず人が確認
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">8</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000003.000187110.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              2027年統一地方選挙に向け、新サービス「AI選挙区情勢分析」を2027年1月18日より提供開始
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">9</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000010.000183999.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              パワーハウスジム札幌ジャパン、筋トレ初心者に向けた男性限定グループセッションを1月9日から定期開催
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T19:40:02+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">10</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000024.000158976.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【CELORABY】新年を記念した「LUCKY BOX」の販売開始！人気商品が最大43％OFF
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:40:36+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">11</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000015.000181444.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              海外の美術館にも作品が収蔵される「やまなみ工房」のアートが、甲賀市ふるさと納税の返礼品として登場！！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T15:40:32+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">12</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000189.000166170.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              戦争とエボラの中、それでも命を守る。なかよし学園、3年ぶりにコンゴ民主共和国・ゴマへ--REHEMA病院に井戸掘削の資金を贈呈
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">13</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000207.000177867.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【えびそば一幻】監修！濃厚えびつけめん、14日間の期間限定販売！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">14</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000001121.000122416.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              和食さと 「キッズお年玉クーポン」を数量限定で配布！新春ぬりえつき♪1月1日(金・祝)から各店で配布スタート
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">15</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000004.000189414.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              幅広・太めの結婚指輪にも「快適な着け心地」を。機能性ジュエリー「serensway」が美しさと実用性を両立
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">16</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000040.000146269.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【兵庫県加古川市】「COSAJI」の夜が生まれ変わる！飲んで食べて語らえる社交場『Bar Dining 9BAN』2027年2月9日(火)リニューアルオープン
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T15:40:32+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">17</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000149.000115131.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【井野駅】パーソナルジムReViNa(レビナ)高崎店が2027年1月15日(金)オープン！無料体験実施中！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">18</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000147.000115131.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【掛川駅】パーソナルジムReViNa(レビナ)掛川店が2027年1月1日(金)オープン！無料体験実施中！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">19</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000009975.000014827.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              STARDOM・上谷沙弥、新たなYouTubeチャンネル開設！『沙弥様の悪夢ちゃんねる。』1/1 元日始動！夢に向かってあらゆることに挑戦！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">20</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000022.000064632.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              健栄製薬創立80周年 シリーズ第1弾「酸化マグネシウムE便秘薬」　健栄製薬が、お悩みの皆様に寄り添う新たなコミュニケーションを始動
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-09-01T22:40:38+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">21</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000500.000015126.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              TVアニメ『はぐれアイドル地獄変』キービジュアル第2弾公開！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T14:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">22</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000062.000172275.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【年末年始も“健美ラーメン”の灯りを消さない】食のインフラとして大晦日・元旦も24時間営業。元祖トマトラーメン三味（333)が2026～2027年 年末年始の営業時間を発表!!!
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:45:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">23</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000007.000172229.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              高級海鮮丼専門店「Tokyo Sushi Bowl」が銀座に2号店をオープン、開業と同時にハラル認証も取得
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:40:36+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">24</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000002.000189688.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              恋愛ゲームに、現実の続きがあったら。クリアすると本人に「会いたい」を送れる『OSHIMI（オシミー）』、本格展開を開始
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">25</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000061.000184560.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【新しいMVVの発表と、&quot;社員が選ぶ&quot;優秀社員賞の表彰で1年を締めくくる】陽吉グループ、第六期第三四半期総会 兼 2026年納会を開催 ― 赤坂のホテルに全社員が集結、上場に向けた組織づくりの節目に
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">26</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000420.000068061.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              ハックルベリー、ショップサーブをご利用の店舗様向けに「Shopifyへのお引っ越し」相談受付を開始　早期の販売再開を支援
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">27</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000125.000083134.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              LONGi、CDP「気候変動」「水セキュリティ」の2分野で最高評価の「Aリスト」に選定
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">28</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000163.000162422.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              相談・会員・イベントの入口をひとつに。自治体・企業・地域団体のためのオンライン総合窓口「COMMON CONNECT」を公開
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">29</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000001669.000003270.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【12/31(木)より】＜最大70%OFF＞NYオンラインにて『クリアランスセール』開催！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">30</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000001763.000099047.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              1/15(金)～！TVアニメ「探偵はもう、死んでいる。Season2」コラボカフェをキュアメイドカフェにて開催！【タブリエ・マーケティング株式会社】
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T13:15:17+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">31</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000001098.000060459.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              REAL AKIBA BOYZ、デジタルシングル「トゥエニー」を2027年1月14日（木）配信リリース！本日21時30分～TOKYO FMの番組で宇宙初フルオンエア
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">32</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000126.000173726.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              AI創作プラットフォーム「PixAI」、漫画コンテストの受賞作品を発表。PixAIで漫画が読める「漫画コーナー」も開設、受賞作を含む50作品以上を公開予定。漫画制作エージェント「Saki」も同日公開
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">33</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000144.000115131.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【上永谷駅】パーソナルジムReViNa(レビナ)上永谷店が2027年1月1日(金)オープン！無料体験実施中！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">34</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000048.000097619.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              複眼経済塾が創業10年の節目に。会員制コミュニティ「複眼倶楽部」を2027年1月1日に発足
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">35</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000143.000115131.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【朝霞台駅】パーソナルジムReViNa(レビナ)朝霞台店が2027年1月1日(金)オープン！無料体験実施中！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">36</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000442.000024989.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              冬休み、クレーンゲームで本物の宝石との出会いを！ クレーンゲーム専門店「エブリデイ」に新景品「ひみつの宝石箱」が12月31日（木）より登場！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">37</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000031.000069490.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              UQIYO、英語ライフスタイルメディア「The Raven Reports」の表紙特集に登場
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">38</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000145.000115131.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【西院駅】パーソナルジムReViNa(レビナ)西院店が2027年1月1日(金)オープン！無料体験実施中！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">39</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000146.000115131.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【日野駅】パーソナルジムReViNa(レビナ)日野店が2027年1月1日(金)オープン！無料体験実施中！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">40</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000148.000115131.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【井土ヶ谷駅】パーソナルジムReViNa(レビナ)弘明寺店が2027年1月1日(金)オープン！無料体験実施中！
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+
+      <article class="article">
+        <div class="number">41</div>
+        <div>
+          <h2>
+            <a href="https://prtimes.jp/main/html/rd/p/000000008.000193390.html"
+               target="_blank"
+               rel="noopener noreferrer">
+              【先着10社】月5万円で営業相談し放題「カチトル顧問」モニター募集
+            </a>
+          </h2>
+          <p class="date">公開日時：2026-12-31T12:40:35+09:00</p>
+        </div>
+      </article>
+  </main>
+
+  <textarea id="analysisText">以下はPR TIMESの新着記事一覧です。
+取得日時: 2027/01/01 02:16
+記事数: 41
+
+日本株投資家の視点で分析してください。
+
+日本の上場企業、その子会社、ブランド、保有IPに関連し、
+売上、利益、集客、受注、価格、事業価値、知名度などに
+影響する可能性がある記事を抽出してください。
+
+各候補について、次を示してください。
+
+1. 関連する上場企業名と証券コード
+2. 記事との関係
+3. 株価材料としての強さ（高・中・低）
+4. 注目する理由
+5. 業績への影響経路
+6. 追加で確認すべき情報
+7. 資本関係や証券コードの不確実性
+
+有望な記事がない場合は、無理に候補を挙げず、
+「今回は強い株価材料なし」と明記してください。
+
+=== 記事一覧 ===
+
+1.
+タイトル: 少数株ドットコム、創業者・山中裕　読書会「鈴木一功・田中亘『バリュエーションの理論と実務』を読む」を3月10日に開催
+URL: https://prtimes.jp/main/html/rd/p/000000650.000158730.html
+公開日時: 2027-01-01T02:10:02+09:00
+
+2.
+タイトル: 会議737件の文字起こしにAIを使った費用を公開
+URL: https://prtimes.jp/main/html/rd/p/000000125.000121749.html
+公開日時: 2026-12-30T14:15:17+09:00
+
+3.
+タイトル: AIが24時間いつでも問診、医師からLINEでオーダーメイドに返事が届く健康相談を1月開始。健康管理アプリ「URカルテ」が、国の「デジタル化・AI導入補助金2026」の対象ITツールに登録
+URL: https://prtimes.jp/main/html/rd/p/000000008.000175322.html
+公開日時: 2026-12-31T13:40:36+09:00
+
+4.
+タイトル: LightSpeed Studios、ゲーム用3Dアセットの構造を考慮した生成・編集を支援する「LAP 3D Agent」を発表
+URL: https://prtimes.jp/main/html/rd/p/000000003.000197343.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+5.
+タイトル: リーガルアクセス、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始
+URL: https://prtimes.jp/main/html/rd/p/000000003.000161697.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+6.
+タイトル: 中小企業の仕組み全体をAIとDXで見直す、オーダーメイド開発を1月に開始。要件定義とデモは一定の範囲まで無料、決めた範囲の開発費は途中で上げない
+URL: https://prtimes.jp/main/html/rd/p/000000002.000197530.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+7.
+タイトル: 株式会社Gen AI Beans、事務の仕事ひとつからAI社員に任せる「AI置き換え戦略室」を正式提供開始 ―― お客さまへの送信や登録の前に、必ず人が確認
+URL: https://prtimes.jp/main/html/rd/p/000000006.000188524.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+8.
+タイトル: 2027年統一地方選挙に向け、新サービス「AI選挙区情勢分析」を2027年1月18日より提供開始
+URL: https://prtimes.jp/main/html/rd/p/000000003.000187110.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+9.
+タイトル: パワーハウスジム札幌ジャパン、筋トレ初心者に向けた男性限定グループセッションを1月9日から定期開催
+URL: https://prtimes.jp/main/html/rd/p/000000010.000183999.html
+公開日時: 2026-12-31T19:40:02+09:00
+
+10.
+タイトル: 【CELORABY】新年を記念した「LUCKY BOX」の販売開始！人気商品が最大43％OFF
+URL: https://prtimes.jp/main/html/rd/p/000000024.000158976.html
+公開日時: 2026-12-31T13:40:36+09:00
+
+11.
+タイトル: 海外の美術館にも作品が収蔵される「やまなみ工房」のアートが、甲賀市ふるさと納税の返礼品として登場！！
+URL: https://prtimes.jp/main/html/rd/p/000000015.000181444.html
+公開日時: 2026-12-31T15:40:32+09:00
+
+12.
+タイトル: 戦争とエボラの中、それでも命を守る。なかよし学園、3年ぶりにコンゴ民主共和国・ゴマへ--REHEMA病院に井戸掘削の資金を贈呈
+URL: https://prtimes.jp/main/html/rd/p/000000189.000166170.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+13.
+タイトル: 【えびそば一幻】監修！濃厚えびつけめん、14日間の期間限定販売！
+URL: https://prtimes.jp/main/html/rd/p/000000207.000177867.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+14.
+タイトル: 和食さと 「キッズお年玉クーポン」を数量限定で配布！新春ぬりえつき♪1月1日(金・祝)から各店で配布スタート
+URL: https://prtimes.jp/main/html/rd/p/000001121.000122416.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+15.
+タイトル: 幅広・太めの結婚指輪にも「快適な着け心地」を。機能性ジュエリー「serensway」が美しさと実用性を両立
+URL: https://prtimes.jp/main/html/rd/p/000000004.000189414.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+16.
+タイトル: 【兵庫県加古川市】「COSAJI」の夜が生まれ変わる！飲んで食べて語らえる社交場『Bar Dining 9BAN』2027年2月9日(火)リニューアルオープン
+URL: https://prtimes.jp/main/html/rd/p/000000040.000146269.html
+公開日時: 2026-12-31T15:40:32+09:00
+
+17.
+タイトル: 【井野駅】パーソナルジムReViNa(レビナ)高崎店が2027年1月15日(金)オープン！無料体験実施中！
+URL: https://prtimes.jp/main/html/rd/p/000000149.000115131.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+18.
+タイトル: 【掛川駅】パーソナルジムReViNa(レビナ)掛川店が2027年1月1日(金)オープン！無料体験実施中！
+URL: https://prtimes.jp/main/html/rd/p/000000147.000115131.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+19.
+タイトル: STARDOM・上谷沙弥、新たなYouTubeチャンネル開設！『沙弥様の悪夢ちゃんねる。』1/1 元日始動！夢に向かってあらゆることに挑戦！
+URL: https://prtimes.jp/main/html/rd/p/000009975.000014827.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+20.
+タイトル: 健栄製薬創立80周年 シリーズ第1弾「酸化マグネシウムE便秘薬」　健栄製薬が、お悩みの皆様に寄り添う新たなコミュニケーションを始動
+URL: https://prtimes.jp/main/html/rd/p/000000022.000064632.html
+公開日時: 2026-09-01T22:40:38+09:00
+
+21.
+タイトル: TVアニメ『はぐれアイドル地獄変』キービジュアル第2弾公開！
+URL: https://prtimes.jp/main/html/rd/p/000000500.000015126.html
+公開日時: 2026-12-31T14:40:35+09:00
+
+22.
+タイトル: 【年末年始も“健美ラーメン”の灯りを消さない】食のインフラとして大晦日・元旦も24時間営業。元祖トマトラーメン三味（333)が2026～2027年 年末年始の営業時間を発表!!!
+URL: https://prtimes.jp/main/html/rd/p/000000062.000172275.html
+公開日時: 2026-12-31T13:45:17+09:00
+
+23.
+タイトル: 高級海鮮丼専門店「Tokyo Sushi Bowl」が銀座に2号店をオープン、開業と同時にハラル認証も取得
+URL: https://prtimes.jp/main/html/rd/p/000000007.000172229.html
+公開日時: 2026-12-31T13:40:36+09:00
+
+24.
+タイトル: 恋愛ゲームに、現実の続きがあったら。クリアすると本人に「会いたい」を送れる『OSHIMI（オシミー）』、本格展開を開始
+URL: https://prtimes.jp/main/html/rd/p/000000002.000189688.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+25.
+タイトル: 【新しいMVVの発表と、&quot;社員が選ぶ&quot;優秀社員賞の表彰で1年を締めくくる】陽吉グループ、第六期第三四半期総会 兼 2026年納会を開催 ― 赤坂のホテルに全社員が集結、上場に向けた組織づくりの節目に
+URL: https://prtimes.jp/main/html/rd/p/000000061.000184560.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+26.
+タイトル: ハックルベリー、ショップサーブをご利用の店舗様向けに「Shopifyへのお引っ越し」相談受付を開始　早期の販売再開を支援
+URL: https://prtimes.jp/main/html/rd/p/000000420.000068061.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+27.
+タイトル: LONGi、CDP「気候変動」「水セキュリティ」の2分野で最高評価の「Aリスト」に選定
+URL: https://prtimes.jp/main/html/rd/p/000000125.000083134.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+28.
+タイトル: 相談・会員・イベントの入口をひとつに。自治体・企業・地域団体のためのオンライン総合窓口「COMMON CONNECT」を公開
+URL: https://prtimes.jp/main/html/rd/p/000000163.000162422.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+29.
+タイトル: 【12/31(木)より】＜最大70%OFF＞NYオンラインにて『クリアランスセール』開催！
+URL: https://prtimes.jp/main/html/rd/p/000001669.000003270.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+30.
+タイトル: 1/15(金)～！TVアニメ「探偵はもう、死んでいる。Season2」コラボカフェをキュアメイドカフェにて開催！【タブリエ・マーケティング株式会社】
+URL: https://prtimes.jp/main/html/rd/p/000001763.000099047.html
+公開日時: 2026-12-31T13:15:17+09:00
+
+31.
+タイトル: REAL AKIBA BOYZ、デジタルシングル「トゥエニー」を2027年1月14日（木）配信リリース！本日21時30分～TOKYO FMの番組で宇宙初フルオンエア
+URL: https://prtimes.jp/main/html/rd/p/000001098.000060459.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+32.
+タイトル: AI創作プラットフォーム「PixAI」、漫画コンテストの受賞作品を発表。PixAIで漫画が読める「漫画コーナー」も開設、受賞作を含む50作品以上を公開予定。漫画制作エージェント「Saki」も同日公開
+URL: https://prtimes.jp/main/html/rd/p/000000126.000173726.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+33.
+タイトル: 【上永谷駅】パーソナルジムReViNa(レビナ)上永谷店が2027年1月1日(金)オープン！無料体験実施中！
+URL: https://prtimes.jp/main/html/rd/p/000000144.000115131.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+34.
+タイトル: 複眼経済塾が創業10年の節目に。会員制コミュニティ「複眼倶楽部」を2027年1月1日に発足
+URL: https://prtimes.jp/main/html/rd/p/000000048.000097619.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+35.
+タイトル: 【朝霞台駅】パーソナルジムReViNa(レビナ)朝霞台店が2027年1月1日(金)オープン！無料体験実施中！
+URL: https://prtimes.jp/main/html/rd/p/000000143.000115131.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+36.
+タイトル: 冬休み、クレーンゲームで本物の宝石との出会いを！ クレーンゲーム専門店「エブリデイ」に新景品「ひみつの宝石箱」が12月31日（木）より登場！
+URL: https://prtimes.jp/main/html/rd/p/000000442.000024989.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+37.
+タイトル: UQIYO、英語ライフスタイルメディア「The Raven Reports」の表紙特集に登場
+URL: https://prtimes.jp/main/html/rd/p/000000031.000069490.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+38.
+タイトル: 【西院駅】パーソナルジムReViNa(レビナ)西院店が2027年1月1日(金)オープン！無料体験実施中！
+URL: https://prtimes.jp/main/html/rd/p/000000145.000115131.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+39.
+タイトル: 【日野駅】パーソナルジムReViNa(レビナ)日野店が2027年1月1日(金)オープン！無料体験実施中！
+URL: https://prtimes.jp/main/html/rd/p/000000146.000115131.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+40.
+タイトル: 【井土ヶ谷駅】パーソナルジムReViNa(レビナ)弘明寺店が2027年1月1日(金)オープン！無料体験実施中！
+URL: https://prtimes.jp/main/html/rd/p/000000148.000115131.html
+公開日時: 2026-12-31T12:40:35+09:00
+
+41.
+タイトル: 【先着10社】月5万円で営業相談し放題「カチトル顧問」モニター募集
+URL: https://prtimes.jp/main/html/rd/p/000000008.000193390.html
+公開日時: 2026-12-31T12:40:35+09:00</textarea>
+
+  <script>
+    const copyButton = document.getElementById("copyButton");
+    const copyStatus = document.getElementById("copyStatus");
+    const analysisText = document.getElementById("analysisText");
+
+    copyButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(analysisText.value);
+        copyStatus.textContent = "コピーしました。ChatGPTへ貼り付けてください。";
+      } catch (error) {
+        analysisText.focus();
+        analysisText.select();
+        document.execCommand("copy");
+        copyStatus.textContent = "コピーしました。ChatGPTへ貼り付けてください。";
+      }
+    });
+  </script>
+</body>
+</html>
